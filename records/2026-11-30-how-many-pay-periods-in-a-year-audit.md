@@ -37,12 +37,17 @@
 
 现有前十与本页两篇基准都停在**员工工资单侧**（52/26/24/12、第 27 张支票、每张金额、预扣年化），**没有一篇把这几个数接到雇主侧 run 费链**：一年几个 run × 每次 run 的费 × 补发一次怎么加 × 中途换频率怎么算；本站 calculator 骨架有这块，本篇的三成独家全押这条链，未碰计费人头 / 内部人工 / annualization / 报价转 Y1 成本。
 
-## 4. 方法与偏差声明（两句已逐字写入正文）
+## 4. 方法与偏差声明（2026-12-01 按用户要求改写，已从公开页移除内部话）
 
+原两句（仅存档，不再出现在正文）：
 1. `The rankings and benchmarks on this page come from the user's screenshots; no live SERP was captured independently in this session because the browser extension was offline and Chrome was unavailable.`
 2. `talo.com could not be opened, so no number was taken from its table.`
 
-同段另有用户 11-30 更正的英文表述：`Per the user's November 30 correction, talo has been withdrawn as a benchmark and is not cited in this pass.`
+现行正文（2026-12-01 起）：
+- `We did not independently capture a live SERP for this comparison.`
+- `We have since removed talo from our benchmark set, so it is not cited here.`
+
+用户 12-01 要求：公开页不许出现 the user / user-supplied / 浏览器扩展掉线等内部事；talo 全站统一到"已移出基准集、不引用"，不许一页撤一页还供着。quote-to-first-year-cost 页同日对齐（talo 不再是 three highest-ranked guides 之一，`three` 口径一并改）。
 
 两篇基准已在正文点名并给出 URL（fridayapp、bluecloudcpa），正文明确说明它们给的是区间 / 公布价，不含 run 费链。未声称实测过任何厂商报价。
 

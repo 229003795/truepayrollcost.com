@@ -26,11 +26,18 @@
 
 三篇真前三都停在「区间 / 按规模均价表 / 公布价清单」：fridayapp 给每人每月区间与四要素公式，talo 给人数档价格表，bluecloudcpa 列全公布价并点出 W-2/year-end/setup 是不在 headline price 里的 line items；没有任何一篇把「手上这张写着的报价 → 第一年真成本 → 第二年差额 → 未报价项保持 pending」走完——它们的目标读者是「找市场价」，不是「执行一张具体合同的算术」，所以既没有 Y1→Y2 桥接，也没有未知项处置规则。本站计算器恰好以这三步为骨架，这就是本页的差集。
 
-## 3. 方法偏差声明
+## 3. 方法偏差声明（存档原口径；2026-12-01 公开页已按用户要求改写）
+
+以下为 2026-11-29 建页时的内部记录，不再出现在正文：
 
 - 名次来自用户 2026-11-29 实拍；本会话未独立实拍 SERP（扩展掉线、无 Chrome），因此不复述任何排名变化或新增结果。
 - fridayapp 与 bluecloudcpa 正文在前序会话中实读；本页只用其「给区间 / 给公布价」这一结构性事实，**不引用其任何具体价格数字当事实**。
 - talo 正文未读到（网络不可达）；本页只用用户提供的「按人数档价格表」这一已知描述，**不引用其任何具体数字**，并在正文 source-note 中明示该页打不开。
+
+2026-12-01 起正文实际口径（用户要求）：
+- `We did not independently capture a live SERP for this comparison.`
+- `We have since removed talo from our benchmark set, so it is not cited here.`
+- talo 不再列为 three highest-ranked guides 之一；标题改为 `Where the published-price guides stop`，正文 `None of the three` 改为 `None of these guides`。全站 talo 口径与 how-many-pay-periods-in-a-year 页一致。
 - 本站三个页面（`/paychex-vs-gusto/`、`/quickbooks-payroll-pricing/`、`/how-much-does-payroll-cost/`）正文在本会话中实读；首页三个锚点也已核对。
 - 未宣称实测过任何厂商报价；$948.00→$984.00 与 $1,314.00→$1,446.00 均标为算术演示 / unchanged-rate 情景，不是厂商续约政策或保证。
 - 未写「3 年预测」等本站不存在的模型。
